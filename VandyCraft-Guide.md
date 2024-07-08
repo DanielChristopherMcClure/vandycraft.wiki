@@ -20,7 +20,7 @@ Please follow these instructions carefully, each step matters.
 5. Open the minecraft launcher and navigate to "Installations" there should be one named "forge", highlight it with the mouse and click the folder icon:
 <a href="https://gyazo.com/293af91b1fa3b066ac792d21863668a6"><img src="https://i.gyazo.com/293af91b1fa3b066ac792d21863668a6.gif" alt="Image from Gyazo" width="1000"/></a>
 
-If you've ran the installation before there will be a folder named "mods" but if not which is most likely, create the folder mods and open it.
+If you've ran the installation before there will be a folder named "mods" but if not which is most likely, create the folder "mods" and open it.
 
 6. Move the downloaded "install" file into mods.
 7. Run install (install.bat for Windows | install.command for Mac)
