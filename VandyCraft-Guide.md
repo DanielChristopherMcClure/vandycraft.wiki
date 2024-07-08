@@ -24,6 +24,8 @@ If you've ran the installation before there will be a folder named "mods" but if
 
 6. Move the downloaded "install" file into mods.
 7. Run install (install.bat for Windows | install.command for Mac)
+It might try and stop you from running, just navigate your way through any warnings and press "run anyways" or whatever equivalent.
+8. Wait for the program to finish running, it will take some time.
 
 
 
