@@ -13,9 +13,10 @@ Please follow these instructions carefully, each step matters.
 ![image](https://github.com/DanielChristopherMcClure/vandycraft/assets/35383085/010ec136-1bf1-4e32-ab48-46a9ba4027a6)
 > Install the client (Click OK)
 > If it cannot find your minecraft install, it will tell you. Let me know if this happens.
-4. Download this file:
-- Windows: https://github.com/DanielChristopherMcClure/vandycraft/raw/main/install.bat
-- Mac: https://github.com/DanielChristopherMcClure/vandycraft/raw/main/install.command
+4. Download this file bt clicking 
+![image](https://github.com/DanielChristopherMcClure/vandycraft/assets/35383085/3ee82b08-ad6a-43ad-9ac1-a2036e33add4):
+- Windows: https://github.com/DanielChristopherMcClure/vandycraft/blob/main/install.bat
+- Mac: https://github.com/DanielChristopherMcClure/vandycraft/blob/main/install.command
 5. Open the minecraft launcher and navigate to "Installations" there should be one named "forge", highlight it with the mouse and click the folder icon:
 <a href="https://gyazo.com/293af91b1fa3b066ac792d21863668a6"><img src="https://i.gyazo.com/293af91b1fa3b066ac792d21863668a6.gif" alt="Image from Gyazo" width="1000"/></a>
 
