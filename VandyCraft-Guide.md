@@ -34,7 +34,7 @@ You are done. Now you just launch the forge installation from the minecraft laun
 
 FOR BETTER GAMEPLAY ADD THE CLIENT SIDE MODS:
 
-Client Side mods you should also move into your mods folder can be found here (put each file in the mods folder):
+Client Side mods you should also move into your mods folder can be found here (Excluding the forge installer) (put each file in the mods folder):
 
 https://github.com/DanielChristopherMcClure/vandycraft/tree/main/client_side
 
