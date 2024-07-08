@@ -7,7 +7,7 @@ Please install git from here: https://git-scm.com/downloads
 
 Please follow these instructions carefully, each step matters.
 
-1. If you haven't already, install the vanilla minecraft launcher and login to Mojang
+1. If you haven't already, install the vanilla minecraft launcher and login to Microsoft
 2. Download this file: https://github.com/DanielChristopherMcClure/vandycraft/raw/main/client_side/server-installer-forge-47.3.4-1.20.1.jar
 3. Double Click the downloaded File, and an install screen like this should appear:
 ![image](https://github.com/DanielChristopherMcClure/vandycraft/assets/35383085/010ec136-1bf1-4e32-ab48-46a9ba4027a6)
