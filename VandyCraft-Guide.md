@@ -31,11 +31,15 @@ If you've ran the installation before there will be a folder named "mods" but if
 You are done. Now you just launch the forge installation from the minecraft launcher. When updates to the mod folder occur, I will tell you on discord and you will need to run the update.command/bat file in the mods folder.
 
 
-FOR BETTER GAMEPLAY ADD THE CLIENT SIDE MODS:
+## FOR BETTER GAMEPLAY ADD THE CLIENT SIDE MODS & Increase RAM:
 
 Client Side mods you should also move into your mods folder can be found here (Excluding the forge installer) (put each file in the mods folder):
 
 https://github.com/DanielChristopherMcClure/vandycraft/tree/main/client_side
+
+If you figure out how much RAM your computer has, go into the launcher and change this number to about half of that (I have 64gb of ram so mine is 32):
+<a href="https://gyazo.com/bf8e77ee5fd0e29708999803a149620e"><img src="https://i.gyazo.com/bf8e77ee5fd0e29708999803a149620e.gif" alt="Image from Gyazo" width="1000"/></a>
+
 
 
 
