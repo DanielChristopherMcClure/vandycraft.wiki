@@ -13,16 +13,13 @@ Please follow these instructions carefully, each step matters.
 ![image](https://github.com/DanielChristopherMcClure/vandycraft/assets/35383085/010ec136-1bf1-4e32-ab48-46a9ba4027a6)
 > Install the client (Click OK)
 > If it cannot find your minecraft install, it will tell you. Let me know if this happens.
-4. Download this file bt clicking 
-![image](https://github.com/DanielChristopherMcClure/vandycraft/assets/35383085/3ee82b08-ad6a-43ad-9ac1-a2036e33add4):
-- Windows: https://github.com/DanielChristopherMcClure/vandycraft/blob/main/install.bat
-- Mac: https://github.com/DanielChristopherMcClure/vandycraft/blob/main/install.command
+4. Download this zipfile: https://drive.google.com/file/d/1RVtfus2cZAVKKnCalOGn-6VXWlOTlVsR/view?usp=drive_link and extract it. 
 5. Open the minecraft launcher and navigate to "Installations" there should be one named "forge", highlight it with the mouse and click the folder icon:
 <a href="https://gyazo.com/293af91b1fa3b066ac792d21863668a6"><img src="https://i.gyazo.com/293af91b1fa3b066ac792d21863668a6.gif" alt="Image from Gyazo" width="1000"/></a>
 
 If you've ran the installation before there will be a folder named "mods" but if not which is most likely, create the folder "mods" and open it.
 
-6. Move the downloaded "install" file into mods.
+6. Move the downloaded "install" (install.bat for Windows | install.command for Mac) file into mods.
 7. Run install (install.bat for Windows | install.command for Mac)
 It might try and stop you from running, just navigate your way through any warnings and press "run anyways" or whatever equivalent.
 8. Wait for the program to finish running, it will take some time.
